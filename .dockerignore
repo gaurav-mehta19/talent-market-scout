@@ -1,0 +1,14 @@
+.venv
+.git
+.env
+.scout
+runs
+samples
+tests
+docs
+**/__pycache__
+.mypy_cache
+.pytest_cache
+.ruff_cache
+.coverage
+*.pdf

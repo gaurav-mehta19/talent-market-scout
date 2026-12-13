@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: talent-market-scout
+    runtime: docker
+    plan: starter
+    healthCheckPath: /api/health
+    disk:
+      name: scout-data
+      mountPath: /data
+      sizeGB: 1
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: ADZUNA_APP_ID
+        sync: false
+      - key: ADZUNA_APP_KEY
+        sync: false

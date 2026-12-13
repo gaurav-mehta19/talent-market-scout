@@ -1,0 +1,8 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "talent_scout": "./src/talent_scout/application/studio.py:make_graph"
+  },
+  "env": ".env",
+  "python_version": "3.12"
+}
