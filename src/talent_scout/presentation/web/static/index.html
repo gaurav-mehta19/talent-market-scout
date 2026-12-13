@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Talent Market Scout</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2323264f'/%3E%3Ccircle cx='14' cy='14' r='7' fill='none' stroke='%23c7c9f0' stroke-width='3'/%3E%3Cpath d='M19 19l6 6' stroke='%23c7c9f0' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Talent Market Scout</div>
+    <div class="tagline">Hiring request in, evidence-backed market brief out</div>
+  </header>
+
+  <main class="layout">
+    <section class="panel" id="request-panel">
+      <h2>Hiring request</h2>
+      <form id="request-form" autocomplete="off">
+        <label for="request-input">Role and location</label>
+        <input id="request-input" name="request" type="text" maxlength="500"
+               placeholder="e.g. Data Analyst, Bangalore" required>
+        <div class="examples">
+          <span>Try:</span>
+          <button type="button" class="chip" data-example="Data Analyst, Bangalore">Data Analyst, Bangalore</button>
+          <button type="button" class="chip" data-example="Engineer, Texas">Engineer, Texas</button>
+          <button type="button" class="chip" data-example="Senior Nurse, Manchester">Senior Nurse, Manchester</button>
+        </div>
+        <div class="row">
+          <label class="inline"><input id="approval-input" type="checkbox" checked> Review the search plan before fetching</label>
+          <label class="inline">User <input id="user-input" type="text" value="default" maxlength="64" class="short"></label>
+        </div>
+        <button id="run-button" type="submit" class="primary">Run scout</button>
+      </form>
+    </section>
+
+    <section class="panel hidden" id="progress-panel">
+      <h2>Progress <span id="thread-label" class="muted"></span></h2>
+      <ol id="progress-list" class="timeline"></ol>
+    </section>
+
+    <section class="panel hidden attention" id="interrupt-panel"></section>
+
+    <section class="panel hidden error" id="error-panel"></section>
+
+    <section class="panel hidden" id="brief-panel"></section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
